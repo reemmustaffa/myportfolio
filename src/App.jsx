@@ -175,6 +175,7 @@ const projectArr = [
     tools:
       "3la-Fein – A React-based social outing planner using React Router & CSS. Features personalized suggestions, a random pick button, and group outing coordination.",
     href: "https://github.com/AbdalrahmanEmara/3la-Fein.git",
+    demo: "https://3la-fein.vercel.app/",
   },
   {
     link: "usePopcorn.png",
@@ -182,6 +183,7 @@ const projectArr = [
     tools:
       "Built a React movie app using useEffect & useState to fetch data, search movies, manage a watchlist, and let users rate what they watched.",
     href: "https://github.com/reemmustaffa/firstUseEffect.git",
+    demo: "https://usepopcorn-ten-ashy.vercel.app/",
   },
   {
     link: "eatnsplit.png",
@@ -189,6 +191,7 @@ const projectArr = [
     tools:
       "Built EatNSplit with React — a smart bill-splitting app using state management to track friends, expenses, and split bills based on what each person ate.",
     href: "https://github.com/reemmustaffa/EatNSplit.git",
+    demo: "https://eat-n-split-tawny.vercel.app/",
   },
   {
     link: "weather.png",
@@ -196,6 +199,7 @@ const projectArr = [
     tools:
       "Developed a responsive weather app with HTML, CSS, and JavaScript, fetching real-time data from a public API and dynamically updating the DOM.",
     href: "https://github.com/reemmustaffa/WeatherApp.git",
+    demo: "https://weather-app-sigma-eosin-89.vercel.app/",
   },
   {
     link: "CRUD.png",
@@ -203,6 +207,7 @@ const projectArr = [
     tools:
       "Built a simple CRUD app with HTML, CSS, and JavaScript, featuring dynamic DOM updates, event handling, and local data storage.",
     href: "https://github.com/reemmustaffa/CRUDS.git",
+    demo: "https://crud-mocha-two-77.vercel.app/",
   },
   {
     link: "Dashboard.png",
@@ -210,6 +215,7 @@ const projectArr = [
     tools:
       "Built a fully responsive, mobile-first landing page using HTML5 & CSS3 with a clean, modern UI.",
     href: "https://github.com/reemmustaffa/Template_4.git",
+    demo: "https://dashboard-orcin-six-65.vercel.app/",
   },
 ];
 
@@ -253,7 +259,7 @@ function Project({ project }) {
           <a href={project.href} target="_blank">
             <FaGithub style={{ color: "#c4c4c4" }} size={25} />
           </a>
-          <a href="https://dashboard-orcin-six-65.vercel.app/" target="_blank">
+          <a href={project.demo} target="_blank">
             <FiExternalLink style={{ color: "#d388c0" }} size={25} />
           </a>
         </div>
